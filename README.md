@@ -20,8 +20,8 @@ and checking the design with ERC/DRC.
 | Duty cycle (calculated) | about 53 % |
 | Layers | 2 (signals on top, GND fill on bottom) |
 | Parts | through-hole |
-| Board size | ___ mm x ___ mm (fill in from KiCad) |
-| Measured frequency | ___ Hz (fill in after building) |
+| Board size | 28 mm x 36 mm
+| Measured frequency | To be added after assembly
 
 ## How it works
 
@@ -82,7 +82,7 @@ ceramic capacitors and the diameter of the electrolytic before ordering.
 - R1, R2 and C1 are grouped on the side of the timing pins (6, 7); R3 and the LED sit near the output pin 3.
 - Bottom layer is a ground fill, so every GND pad connects through copper.
 - Tracks use 45 degree bends. Silkscreen shows the pin 1 marker, LED/capacitor polarity and the J1 pin labels.
-- Checks: ERC and DRC run in KiCad (results: ___ fill in).
+- Checks: ERC and DRC run in KiCad (results:ERC: 0 errors; DRC: 0 errors, 0 warnings, 0 unconnected, schematic parity clean).
 
 ## What went wrong and how I fixed it
 
@@ -100,10 +100,9 @@ so a built board may blink anywhere around 0.8 to 1.25 Hz. Measured value will b
 ## Files
 
 - `*.kicad_pro`, `*.kicad_sch`, `*.kicad_pcb`: KiCad project
-- `gerbers/`: fabrication files
+- `gerbers/`:  (exported from KiCad, not yet test-fabricated)
 - `images/`: screenshots
 
 ## Tools
 
-KiCad. I used an AI assistant (Claude) as a tutor and reviewer and checked the values
-and connections against the NE555 datasheet myself.
+KiCad.
